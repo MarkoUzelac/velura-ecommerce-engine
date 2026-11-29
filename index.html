@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velüra — Luxury Lingerie E-Commerce Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f0c0b;
+      --surface: #1a1614;
+      --gold: #c9a87c;
+      --gold-light: #e8d5b5;
+      --text: #f5f0eb;
+      --muted: #a89a8c;
+      --accent: #8b6b4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 4rem 2rem 2rem;
+      text-align: center;
+      border-bottom: 1px solid rgba(201,168,124,0.2);
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--gold-light);
+    }
+    .subtitle {
+      margin-top: 0.75rem;
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      padding: 1.25rem;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+    nav a {
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--gold-light); }
+    main { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+    section { margin-bottom: 3.5rem; }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.75rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(201,168,124,0.3);
+      padding-bottom: 0.5rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(201,168,124,0.15);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--gold-light);
+    }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    .status {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    .status.ready { background: #2d4a3e; color: #a8e6cf; }
+    .status.progress { background: #4a3d2d; color: #e8d5b5; }
+    .status.blocked { background: #4a2d2d; color: #e6a8a8; }
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(201,168,124,0.15);
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.8rem;
+      background: var(--gold);
+      color: #0f0c0b;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .cta:hover { background: var(--gold-light); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Velüra</h1>
+    <p class="subtitle">Global luxury lingerie & intimate lifestyle e-commerce engine. From Intimate Luxury Boutique to an internationally scalable premium brand.</p>
+    <nav>
+      <a href="#workflow">Workflow</a>
+      <a href="#domains">Domains</a>
+      <a href="#stack">Stack</a>
+      <a href="#criteria">Readiness</a>
+      <a href="#rules">Rules</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>Project Context</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Brand</h3>
+          <p>Velüra / Velüra Lingerie — sophisticated, elegant, feminine, minimalist, premium, trustworthy.</p>
+        </div>
+        <div class="card">
+          <h3>Shopify Domain</h3>
+          <p>intimate-luxury-boutique-zap15.myshopify.com</p>
+          <p style="margin-top:0.5rem;">Connected store (trial): Moja trgovina · vvi1ru-zv.myshopify.com · Croatia · EUR</p>
+        </div>
+        <div class="card">
+          <h3>Stack</h3>
+          <ul>
+            <li>React 19 + TypeScript</li>
+            <li>TanStack Start + Vite</li>
+            <li>Tailwind CSS 4</li>
+            <li>Supabase</li>
+            <li>Shopify Storefront API</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow">
+      <h2>12-Step Execution Workflow</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Inspect</h3><p>Complete codebase, config, architecture, Git history.</p></div>
+        <div class="card"><h3>2. Document</h3><p>Existing functionality.</p></div>
+        <div class="card"><h3>3. Identify</h3><p>Broken and incomplete components.</p></div>
+        <div class="card"><h3>4. Audit</h3><p>Security and credentials.</p></div>
+        <div class="card"><h3>5. Examine</h3><p>Shopify connectivity and checkout.</p></div>
+        <div class="card"><h3>6. Evaluate</h3><p>Supplier integrations and fulfillment.</p></div>
+        <div class="card"><h3>7. Analyze</h3><p>Commercial performance opportunities.</p></div>
+        <div class="card"><h3>8. Prioritize</h3><p>Improvements by business impact.</p></div>
+        <div class="card"><h3>9. Implement</h3><p>Safe improvements.</p></div>
+        <div class="card"><h3>10. Test</h3><p>Automated and manual tests.</p></div>
+        <div class="card"><h3>11. Document</h3><p>All changes.</p></div>
+        <div class="card"><h3>12. Assess</h3><p>Honest production-readiness report.</p></div>
+      </div>
+    </section>
+
+    <section id="domains">
+      <h2>Specialist Domains</h2>
+      <div class="grid">
+        <div class="card"><h3>Shopify Architecture</h3><p>Storefront/Admin API, catalogs, checkout, Markets, webhooks.</p></div>
+        <div class="card"><h3>Suppliers</h3><p>CJdropshipping, DSers, BigBuy, Syncee evaluation & integration.</p></div>
+        <div class="card"><h3>Product Research</h3><p>Demand analysis, competitors, margins, collections.</p></div>
+        <div class="card"><h3>Brand</h3><p>Visual identity, packaging, photography, consistent language.</p></div>
+        <div class="card"><h3>Conversion</h3><p>Product pages, size guides, reviews, abandoned cart, mobile.</p></div>
+        <div class="card"><h3>Markets</h3><p>US, UK, DE, AT, CH, FR, IT, NL localization, taxes, shipping.</p></div>
+        <div class="card"><h3>Marketing</h3><p>Meta, Google, TikTok, SEO, email, influencers, automation.</p></div>
+        <div class="card"><h3>Analytics</h3><p>GA4, GTM, Meta Pixel, Merchant Center, ROAS, contribution.</p></div>
+        <div class="card"><h3>Security</h3><p>Credentials, least privilege, GDPR, webhooks, data minimization.</p></div>
+        <div class="card"><h3>Legal</h3><p>EU consumer law, VAT/OSS, labeling, returns, privacy policies.</p></div>
+      </div>
+    </section>
+
+    <section id="criteria">
+      <h2>Production-Readiness Criteria</h2>
+      <div class="grid">
+        <div class="card"><span class="status progress">In Progress</span><h3 style="margin-top:0.75rem;">Shopify Sync</h3><p>Product synchronization, accurate variants & inventory.</p></div>
+        <div class="card"><span class="status progress">In Progress</span><h3 style="margin-top:0.75rem;">Cart + Checkout</h3><p>Working cart + successful Shopify checkout handoff.</p></div>
+        <div class="card"><span class="status blocked">Requires Auth</span><h3 style="margin-top:0.75rem;">Suppliers</h3><p>Verified supplier connections + tested fulfillment workflows.</p></div>
+        <div class="card"><span class="status progress">In Progress</span><h3 style="margin-top:0.75rem;">Shipping & Returns</h3><p>Accurate shipping & returns information.</p></div>
+        <div class="card"><span class="status blocked">Requires Auth</span><h3 style="margin-top:0.75rem;">International Markets</h3><p>Configured international markets.</p></div>
+        <div class="card"><span class="status blocked">Requires Auth</span><h3 style="margin-top:0.75rem;">Marketing Tracking</h3><p>Verified marketing tracking.</p></div>
+      </div>
+    </section>
+
+    <section id="rules">
+      <h2>Core Rules</h2>
+      <div class="card">
+        <ul>
+          <li>Preserve existing customer and product data. Never delete the catalog without explicit approval.</li>
+          <li>Never spend money, activate ads, enable automatic supplier payments, or run destructive DB migrations without approval.</li>
+          <li>Never use simulated orders as proof of real functionality.</li>
+          <li>Never publish unverified product claims, fabricate reviews, scarcity, or sales stats.</li>
+          <li>Never expose API credentials, tokens, customer records, or payment information.</li>
+          <li>Prefer official documented APIs. Never invent endpoints.</li>
+          <li>Keep modifications reversible whenever practical.</li>
+          <li>Clearly distinguish real measurements from forecasts/estimates.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="text-align:center;">
+      <h2>Next Steps</h2>
+      <p style="color:var(--muted); max-width:600px; margin:0 auto;">This dashboard presents the Velüra Global E-Commerce Engine skill. The underlying automation hub lives in the faceless-automation-hub repository. Upgrade the Shopify trial plan to unlock full selling features.</p>
+      <a class="cta" href="https://admin.shopify.com/store/vvi1ru-zv/settings/plan" target="_blank" rel="noopener">Upgrade Shopify Plan</a>
+    </section>
+  </main>
+
+  <footer>
+    Velüra Global E-Commerce Engine · Deployed from skill package · 2026-11-29<br>
+    Plan: trial — you'll need to upgrade before you can start selling and unlock full features
+  </footer>
+</body>
+</html>
